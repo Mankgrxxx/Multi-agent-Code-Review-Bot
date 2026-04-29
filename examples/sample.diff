@@ -1,0 +1,23 @@
+diff --git a/auth.py b/auth.py
+index e69de29..b6fc4c6 100644
+--- a/auth.py
++++ b/auth.py
+@@ -0,0 +1,18 @@
++import sqlite3
++
++API_KEY = "sk-prod-1234567890abcdef"
++
++def login(username, password):
++    conn = sqlite3.connect("users.db")
++    cur = conn.cursor()
++    query = "SELECT id FROM users WHERE name='" + username + "' AND pw='" + password + "'"
++    cur.execute(query)
++    row = cur.fetchone()
++    if row:
++        return row[0]
++    return True
++
++def is_admin(user):
++    if user == None:
++        return False
++    return user["role"] is "admin"
