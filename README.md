@@ -5,12 +5,6 @@ GitHub repo and every PR gets reviewed by 3 specialist agents
 (security, logic, style) plus a 4th aggregator agent that produces the final
 summary comment.
 
-> Built specifically as a real-world workload for the
-> [Xiaomi MiMo Orbit 100T Token Creator Incentive Program](https://100t.xiaomimimo.com/).
-> Each PR review consumes ~5K–15K tokens of `mimo-v2-pro` and `mimo-v2-flash`.
-
----
-
 ## Why MiMo?
 
 * **`mimo-v2-pro`** — 1M context window means we can fit even very large diffs
@@ -53,8 +47,8 @@ summary that gets posted as a single PR comment — no review noise.
 
 Typical PR (5 files changed) ≈ **22K tokens**. A medium open-source repo
 receiving ~50 PRs / month ≈ **~1.1M tokens / month / repo**. Indexing 100 such
-repos in a CI bot deployment ≈ **~110M tokens / month** — exactly the kind of
-sustained, high-signal usage the 100T program is meant for.
+repos in a CI bot deployment ≈ **~110M tokens / month** of sustained
+inference, dominated by the two reasoning agents.
 
 ## Quickstart
 
