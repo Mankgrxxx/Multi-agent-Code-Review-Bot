@@ -59,8 +59,8 @@ sustained, high-signal usage the 100T program is meant for.
 ## Quickstart
 
 ```bash
-git clone https://github.com/Mankgrxxx/mimo-code-reviewer.git
-cd mimo-code-reviewer
+git clone https://github.com/Mankgrxxx/Multi-agent-Code-Review-Bot.git
+cd Multi-agent-Code-Review-Bot
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
