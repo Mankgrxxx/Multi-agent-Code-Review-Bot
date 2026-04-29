@@ -13,9 +13,9 @@ in Mandarin / English, so submit the **English** version.
 **MiMo Code Reviewer** — Multi-agent AI code review bot powered by Xiaomi MiMo V2.5
 
 ### Project URL / Evidence
-- GitHub: <https://github.com/Mankgrxxx/mimo-code-reviewer>
-- Sample review output: <https://github.com/Mankgrxxx/mimo-code-reviewer/blob/main/examples/sample-review-output.md>
-- Architecture diagram and token economics: <https://github.com/Mankgrxxx/mimo-code-reviewer#architecture>
+- GitHub: <https://github.com/Mankgrxxx/Multi-agent-Code-Review-Bot>
+- Sample review output: <https://github.com/Mankgrxxx/Multi-agent-Code-Review-Bot/blob/main/examples/sample-review-output.md>
+- Architecture diagram and token economics: <https://github.com/Mankgrxxx/Multi-agent-Code-Review-Bot#architecture>
 
 ### Project description
 MiMo Code Reviewer is a multi-agent code review bot that listens to GitHub
