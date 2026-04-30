@@ -210,6 +210,13 @@ def cmd_build(args: argparse.Namespace) -> int:
     )
     if debug_report.success:
         (workdir / project.entrypoint).write_text(debug_report.final_source, encoding="utf-8")
+        # Sync the in-memory project so the deployment simulator does not
+        # re-materialise the original (un-debugged) entrypoint and overwrite
+        # the repaired source on disk.
+        for f in project.files:
+            if f.path == project.entrypoint:
+                f.content = debug_report.final_source
+                break
 
     store = VersionStore(args.store)
     version = store.commit(
